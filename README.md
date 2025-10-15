@@ -61,7 +61,7 @@ Page_Apple_Watch/
 ***
 ## 💡 Aprendizados:
 
-- Durante o desenvolvimento deste projeto, foram reforçados conceitos como:
+Durante o desenvolvimento deste projeto, foram reforçados conceitos como:
 - Organização de pastas e assets em um projeto front-end.
 - Manipulação de elementos DOM com JavaScript puro.
 - Uso de design responsivo para adaptar a página a diferentes telas.
