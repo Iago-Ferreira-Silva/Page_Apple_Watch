@@ -1,7 +1,7 @@
 <h1 align="center">🍎 Projeto Apple Watch Page</h1>
 
 <p align="center">
-  Recriação da página oficial do <strong>Apple Watch</strong>, desenvolvida com foco em design, interatividade e responsividade.<br/>
+  Recriação da página oficial do <strong>Apple Watch</strong>, desenvolvida com foco em design e interatividade.<br/>
   Construída utilizando <code>HTML</code>, <code>CSS</code> e <code>JavaScript</code>.
 </p>
 
@@ -18,7 +18,7 @@
 ## 📖 Descrição
 
 O **Apple Watch Page** é um projeto front-end que recria a página oficial do **Apple Watch**, com foco em fidelidade visual e interatividade.
-O objetivo é **praticar conceitos de desenvolvimento web** e aplicar boas práticas de estruturação, design responsivo e manipulação do DOM.
+O objetivo é **praticar conceitos de desenvolvimento web** e aplicar boas práticas de estruturação e manipulação do DOM.
 
 ---
 
@@ -27,7 +27,6 @@ O objetivo é **praticar conceitos de desenvolvimento web** e aplicar boas prát
 - 🎨 Exibição interativa de diferentes **opções de cores** do Apple Watch.
 - 🖼️ Alteração dinâmica das imagens conforme a cor selecionada.
 - 💻 Layout inspirado no design original da Apple.
-- 📱 Página **totalmente responsiva** e leve.
 
 ***
 
@@ -55,7 +54,7 @@ Page_Apple_Watch/
 ## 🛠️ TECNOLOGIAS UTILIZADAS:
 
 - `HTML5`: Estrutura e semântica da página.
-- `CSS3`: Estilização moderna e responsividade.
+- `CSS3`: Estilização moderna e intuitiva.
 - `JavaScript`: Lógica de interatividade e troca de imagens.
 
 ***
@@ -64,7 +63,6 @@ Page_Apple_Watch/
 Durante o desenvolvimento deste projeto, foram reforçados conceitos como:
 - Organização de pastas e assets em um projeto front-end.
 - Manipulação de elementos DOM com JavaScript puro.
-- Uso de design responsivo para adaptar a página a diferentes telas.
 - Implementação de componentes visuais interativos.
 
 ***
